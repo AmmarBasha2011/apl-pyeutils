@@ -1,0 +1,20 @@
+{
+  "name": "pyeutils",
+  "package": "pyeutils",
+  "version": "1.0.0",
+  "title": "مكتبة pyeutils — مكتبة pyeutils للغة APL للغة APL",
+  "description": "مكتبة pyeutils للغة APL. كلمات عربية للغة APL تلف حزمة pyeutils.",
+  "entry": "pyeutils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyeutils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyeutils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyeutils"
+}
