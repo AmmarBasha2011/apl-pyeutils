@@ -1,20 +1,21 @@
 {
- "name": "pyeutils",
- "package": "pyeutils",
- "version": "1.0.0",
- "title": "مكتبة pyeutils للغة APL",
- "description": "استعلام قواعد NCBI الحيوية بأسماء عربية: البحث والتصنيف والملخصات.",
- "entry": "pyeutils_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "pyeutils"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "pyeutils"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-pyeutils"
+  "name": "pyeutils",
+  "package": "pyeutils",
+  "version": "1.0.0",
+  "title": "مكتبة pyeutils للغة APL",
+  "description": "استعلام قواعد NCBI الحيوية بأسماء عربية: البحث والتصنيف والملخصات. minio (~91 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "entry": "pyeutils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyeutils",
+    "minio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyeutils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyeutils"
 }
